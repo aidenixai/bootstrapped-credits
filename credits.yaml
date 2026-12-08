@@ -231,6 +231,19 @@
   notes: "Launched in the last 3 years. Opt-in email only, no cold lists."
   checked: 2026-11-14
 
+- name: specgit for startups (Direct track)
+  url: https://specgit.com/startups
+  category: growth
+  amount: "100% off Pro in Year 1 + 50% off in Year 2, up to 50 seats (up to $7,200)"
+  expires: "24 months (12 months free + 12 months 50% off)"
+  claude: "n/a"
+  gpt: "n/a"
+  open_models: "n/a"
+  no_round: "yes"
+  we_got: ""
+  notes: "Under 5 years old, raised under $5M, active GitHub org, new paying startups. No investor required; partner track covers up to 100 seats ($14,400)."
+  checked: 2026-12-08
+
 - name: Groq
   url: https://console.groq.com/
   category: free
