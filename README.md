@@ -82,6 +82,7 @@ NVIDIA Inception). We update the total only when credits land.
 | [Voyage AI](https://docs.voyageai.com/docs/pricing) | 50M embedding tokens per month | Free tier, no application. |
 | [Exa](https://exa.ai/pricing) | $10 per month; startup grant up to $1,000 (ask via the pricing page) | Web search for agents. |
 | [Linkup](https://www.linkup.so/startups) | $20 per month; startup program up to $5,000 | Web search for agents. Sign up with a work email. |
+| [ReMynd](https://remyndai.com) | Freemium | Desktop app giving your computer local photographic memory for you and your AI agents; ReMynd Teams gives teams weekly reports on replaceable busywork and workflows. |
 <!-- free:end -->
 
 ## Order we'd apply in, starting from zero
