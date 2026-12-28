@@ -70,6 +70,7 @@ NVIDIA Inception). We update the total only when credits land.
 | [PostHog for Startups](https://posthog.com/startups) | $50,000 | 12 months from application | Clock starts at application. Apply the day you install analytics. Not usable on PostHog AI. | 2026-11-14 |
 | [Google Ads new advertiser offer](https://ads.google.com/) | matched credit up to $1,500 | 60 days to spend, credit expires 60 days after it lands | Not free money: you spend first ($500 gets $500, more gets up to $1,500). New ad accounts only. | 2026-11-14 |
 | [SendPulse startup grant](https://sendpulse.com/) | $5,000 | 12 months | Launched in the last 3 years. Opt-in email only, no cold lists. | 2026-11-14 |
+| [specgit for startups (Direct track)](https://specgit.com/startups) | 100% off Pro in Year 1 + 50% off in Year 2, up to 50 seats (up to $7,200) | 24 months (12 months free + 12 months 50% off) | Under 5 years old, raised under $5M, active GitHub org, new paying startups. No investor required; partner track covers up to 100 seats ($14,400). | 2026-12-08 |
 <!-- growth:end -->
 
 ## Free tiers, no application
