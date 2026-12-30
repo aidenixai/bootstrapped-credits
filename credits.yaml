@@ -295,3 +295,16 @@
   we_got: ""
   notes: "Web search for agents. Sign up with a work email."
   checked: 2026-11-14
+
+- name: Zipline
+  url: https://zipline.fast/pricing
+  category: free
+  amount: "12,000 vCPU-minutes per month"
+  expires: "ongoing"
+  claude: "n/a"
+  gpt: "n/a"
+  open_models: "n/a"
+  no_round: "yes"
+  we_got: ""
+  notes: "Linux runners for GitHub Actions. No card needed."
+  checked: 2026-12-28
