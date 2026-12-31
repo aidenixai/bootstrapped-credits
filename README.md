@@ -57,6 +57,7 @@ NVIDIA Inception). We update the total only when credits land.
 | [Cloudflare for Startups (bootstrapped tier)](https://www.cloudflare.com/forstartups/) | $10,000 | 1 year | $10,000 | Raised under $1M, live website, first application. R2, Workers, D1, Vectorize. | 2026-11-14 |
 | [OVHcloud Startup Program (START)](https://startup.ovhcloud.com/) | EUR 10,000 (up to $12,000 on the US site) | 12 months | - | Needs a proof of concept or MVP. A round is required only for the Scale tier. | 2026-11-14 |
 | [Oracle AI SMB Bundle](https://www.oracle.com/artificial-intelligence/smb-bundle/) | $12,000 per year, up to 3 years | yearly | - | US private businesses only. One application per company. | 2026-11-08 |
+| [Fly.io for Startups (bootstrapped tier)](https://fly.io/startups) | up to $1,000 | 1 year | - | Registered business with an EIN or local equivalent. Machines, Sprites, Managed Postgres, volumes and bandwidth. | 2026-12-30 |
 | [RunPod Startup Program (Starter)](https://runpod.io/startup-program) | $1,000 | 12 months | - | Raised under $1M, real GPU workload. | 2026-11-08 |
 | [bunny.net HopStart](https://bunny.net/HopStart/) | $50,000 / $25,000 / $10,000 for the top 3 | 1 year | - | A contest, not a grant: three winners per round. CDN and storage. Round 5 closes Nov 30, 2026. | 2026-11-14 |
 <!-- servers:end -->
