@@ -153,6 +153,19 @@
   notes: "US private businesses only. One application per company."
   checked: 2026-11-08
 
+- name: Fly.io for Startups (bootstrapped tier)
+  url: https://fly.io/startups
+  category: servers
+  amount: "up to $1,000"
+  expires: "1 year"
+  claude: "n/a"
+  gpt: "n/a"
+  open_models: "n/a"
+  no_round: "yes"
+  we_got: ""
+  notes: "Registered business with an EIN or local equivalent. Machines, Sprites, Managed Postgres, volumes and bandwidth."
+  checked: 2026-12-30
+
 - name: RunPod Startup Program (Starter)
   url: https://runpod.io/startup-program
   category: servers
