@@ -295,3 +295,16 @@
   we_got: ""
   notes: "Web search for agents. Sign up with a work email."
   checked: 2026-11-14
+
+- name: Meetful
+  url: https://meetful.com/perks
+  category: free
+  amount: "Unlimited free video meetings + 300 min stored video; 1–3 months Premium free ($10–$30 value, no card)"
+  expires: "Free tier ongoing; 1–3 month Premium perk does not auto-renew"
+  claude: "n/a"
+  gpt: "n/a"
+  open_models: "native MCP for Claude, Codex, Cursor"
+  no_round: "yes"
+  we_got: ""
+  notes: "Zero credit card, no bots in native rooms, unlimited Zoom/Meet/Teams notetaker on Premium, and 3 months free for startups at meetful.com/perks/funded."
+  checked: 2027-01-01

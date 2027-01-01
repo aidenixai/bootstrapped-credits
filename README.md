@@ -82,6 +82,7 @@ NVIDIA Inception). We update the total only when credits land.
 | [Voyage AI](https://docs.voyageai.com/docs/pricing) | 50M embedding tokens per month | Free tier, no application. |
 | [Exa](https://exa.ai/pricing) | $10 per month; startup grant up to $1,000 (ask via the pricing page) | Web search for agents. |
 | [Linkup](https://www.linkup.so/startups) | $20 per month; startup program up to $5,000 | Web search for agents. Sign up with a work email. |
+| [Meetful](https://meetful.com/perks) | Unlimited free video meetings + 300 min stored video; 1–3 months Premium free ($10–$30 value, no card) | Zero credit card, no bots in native rooms, unlimited Zoom/Meet/Teams notetaker on Premium, and 3 months free for startups at meetful.com/perks/funded. |
 <!-- free:end -->
 
 ## Order we'd apply in, starting from zero
