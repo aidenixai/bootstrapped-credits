@@ -82,6 +82,7 @@ NVIDIA Inception). We update the total only when credits land.
 | [Voyage AI](https://docs.voyageai.com/docs/pricing) | 50M embedding tokens per month | Free tier, no application. |
 | [Exa](https://exa.ai/pricing) | $10 per month; startup grant up to $1,000 (ask via the pricing page) | Web search for agents. |
 | [Linkup](https://www.linkup.so/startups) | $20 per month; startup program up to $5,000 | Web search for agents. Sign up with a work email. |
+| [PDFFields QSBS Calculator](https://www.pdffields.com/qsbs-calculator) | free browser-local calculation, no signup | Section 1202 QSBS exclusion estimator that runs locally in the browser with no uploads. Optional paid plans add batch ZIP workflows. |
 <!-- free:end -->
 
 ## Order we'd apply in, starting from zero

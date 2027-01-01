@@ -295,3 +295,16 @@
   we_got: ""
   notes: "Web search for agents. Sign up with a work email."
   checked: 2026-11-14
+
+- name: PDFFields QSBS Calculator
+  url: https://www.pdffields.com/qsbs-calculator
+  category: free
+  amount: "free browser-local calculation, no signup"
+  expires: "ongoing"
+  claude: "n/a"
+  gpt: "n/a"
+  open_models: "n/a"
+  no_round: "yes"
+  we_got: ""
+  notes: "Section 1202 QSBS exclusion estimator that runs locally in the browser with no uploads. Optional paid plans add batch ZIP workflows."
+  checked: 2027-01-01
