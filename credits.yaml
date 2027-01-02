@@ -234,7 +234,7 @@
 - name: Groq
   url: https://console.groq.com/
   category: free
-  amount: "14,400 requests per day"
+  amount: "100 requests per day per model (10 per minute)"
   expires: "ongoing"
   claude: "no"
   gpt: "no"
@@ -242,7 +242,7 @@
   no_round: "yes"
   we_got: ""
   notes: "Free tier, no application."
-  checked: 2026-11-14
+  checked: 2027-01-02
 
 - name: Google AI Studio
   url: https://aistudio.google.com/
@@ -255,25 +255,25 @@
   no_round: "yes"
   we_got: ""
   notes: "Data may be used for training on the free tier."
-  checked: 2026-11-14
+  checked: 2027-01-02
 
 - name: Voyage AI
   url: https://docs.voyageai.com/docs/pricing
   category: free
-  amount: "50M embedding tokens per month"
-  expires: "ongoing"
+  amount: "200M tokens once per account (voyage-4 models)"
+  expires: "one-time allowance"
   claude: "n/a"
   gpt: "n/a"
   open_models: "embeddings"
   no_round: "yes"
   we_got: ""
   notes: "Free tier, no application."
-  checked: 2026-11-14
+  checked: 2027-01-02
 
 - name: Exa
   url: https://exa.ai/pricing
   category: free
-  amount: "$10 per month; startup grant up to $1,000 (ask via the pricing page)"
+  amount: "$10 per month; startup grant up to $15,000"
   expires: "monthly; grant expiry not published"
   claude: "n/a"
   gpt: "n/a"
@@ -281,12 +281,12 @@
   no_round: "yes"
   we_got: ""
   notes: "Web search for agents."
-  checked: 2026-11-14
+  checked: 2027-01-02
 
 - name: Linkup
   url: https://www.linkup.so/startups
   category: free
-  amount: "$20 per month; startup program up to $5,000"
+  amount: "$20 per month; startup program up to $20,000"
   expires: "monthly; grant expiry not published"
   claude: "n/a"
   gpt: "n/a"
@@ -294,4 +294,4 @@
   no_round: "yes"
   we_got: ""
   notes: "Web search for agents. Sign up with a work email."
-  checked: 2026-11-14
+  checked: 2027-01-02

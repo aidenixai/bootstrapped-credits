@@ -77,11 +77,11 @@ NVIDIA Inception). We update the total only when credits land.
 <!-- free:start -->
 | Service | Free allowance | Notes |
 |---|---|---|
-| [Groq](https://console.groq.com/) | 14,400 requests per day | Free tier, no application. |
+| [Groq](https://console.groq.com/) | 100 requests per day per model (10 per minute) | Free tier, no application. |
 | [Google AI Studio](https://aistudio.google.com/) | Gemini free tier | Data may be used for training on the free tier. |
-| [Voyage AI](https://docs.voyageai.com/docs/pricing) | 50M embedding tokens per month | Free tier, no application. |
-| [Exa](https://exa.ai/pricing) | $10 per month; startup grant up to $1,000 (ask via the pricing page) | Web search for agents. |
-| [Linkup](https://www.linkup.so/startups) | $20 per month; startup program up to $5,000 | Web search for agents. Sign up with a work email. |
+| [Voyage AI](https://docs.voyageai.com/docs/pricing) | 200M tokens once per account (voyage-4 models) | Free tier, no application. |
+| [Exa](https://exa.ai/pricing) | $10 per month; startup grant up to $15,000 | Web search for agents. |
+| [Linkup](https://www.linkup.so/startups) | $20 per month; startup program up to $20,000 | Web search for agents. Sign up with a work email. |
 <!-- free:end -->
 
 ## Order we'd apply in, starting from zero
